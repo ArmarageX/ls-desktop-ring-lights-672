@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ls-desktop-ring-lights-672.onrender.com/sitemap.xml
