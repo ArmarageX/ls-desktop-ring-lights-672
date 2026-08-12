@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://ls-desktop-ring-lights-672.onrender.com/sitemap.xml
+Sitemap: https://injoylabs-fos-test.global.ssl.fastly.net/providers/fastly/row672-desktop-ring-lights-phone-holder/sitemap.xml

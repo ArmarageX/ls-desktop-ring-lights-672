@@ -1,7 +1,7 @@
 # Row 672 publication plan
 
 - Publication: **Beam Desk Notes**; fictional editor **Avery Lin**; contact `editor@beamdesknotes.example` (reserved example domain).
-- Provider: Render static site. Intended new service/repository name: `ls-desktop-ring-lights-672`. Final origin: `https://ls-desktop-ring-lights-672.onrender.com/` (subject to API-confirmed creation).
+- Provider: Fastly Object Storage through the established Fastly VCL delivery service. Object prefix: `providers/fastly/row672-desktop-ring-lights-phone-holder/`. Final origin: `https://injoylabs-fos-test.global.ssl.fastly.net/providers/fastly/row672-desktop-ring-lights-phone-holder/`.
 - Main article: **A Desk-First Method for Choosing a Ring Light and Phone Holder**. First H2 contains one contextual link to the exact LeStallion target. Near-bottom provenance note contains one link to row 671; it is explicitly described as unrelated publication-chain provenance.
 - Guides: `desk-footprint-stability.html`, `light-size-distance.html`, `phone-clamp-fit.html`, `power-controls-cables.html`, `video-call-camera-angles.html`, `glare-color-backgrounds.html`.
 - Visual direction: asymmetrical research-notebook / lighting-cue sheet; midnight navy, warm vellum, coral and mint; numbered margin markers, clipped cards, compact dense navigation. Distinct from row 671 waveform/field-guide styling.
